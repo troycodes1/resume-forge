@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "ResumeForge",
+    "slug": "resume-forge",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "resumeforge",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#FFFFFF",
+      "resizeMode": "contain"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.troycodes.resumeforge"
+    },
+    "android": {
+      "package": "com.troycodes.resumeforge",
+      "adaptiveIcon": {
+        "backgroundColor": "#FFFFFF"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
